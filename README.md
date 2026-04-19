@@ -15,7 +15,7 @@ Objectives of project:
 * Differentiate access rights for different types of users (admin and user).
 
 By following this link you can find Project Requirement List, Documentation, Test Cases and Outputs of my project:
-[Final Project Documentation.docx](https://github.com/user-attachments/files/26872764/Final.Project.Documentation.docx)
+[Fianal Project Documentation](https://1drv.ms/w/c/AD07D13869A1627A/IQDjy7MS0lmBSpXYLF6qSMFbAexjbmhn3rmNBqv3cUq3yLc?e=lhsdSr)
 
 And here is the presentation of my project:
 [Presentation.pdf](https://github.com/user-attachments/files/26872763/book.pdf)
